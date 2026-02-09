@@ -1,0 +1,19 @@
+[20344:20300:0827/151926.436:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:202] No machine level policy manager exists.
+[21052:26476:0827/151926.646:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[17592:30672:0827/151926.647:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[18740:20500:0827/151926.650:ERROR:ui\gl\direct_composition_support.cc:615] AMD VideoProcessorGetOutputExtension failed: Unspecified error (0x80004005)
+[18740:20500:0827/151926.652:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[27424:25436:0827/151927.042:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[20344:20300:0827/151927.271:INFO:CONSOLE:1] "Test data already exists", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.274:INFO:CONSOLE:1] "Data initialization result: [object Object]", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.274:INFO:CONSOLE:1] "Users in DB: 23 [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "Classes in DB: 39", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "Bookings in DB: 1 [object Object]", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "Database initialized! Available commands:", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "  await window.db.getAll("users")", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "  await window.db.getAll("classes")", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "  await window.db.getAll("bookings")", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.275:INFO:CONSOLE:1] "  await window.testData.resetAllData() - Reset all data", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:20300:0827/151927.505:INFO:CONSOLE:0] "[DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o", source: https://appbrewery.github.io/gym/login/ (0)
+[20344:20300:0827/151927.780:INFO:CONSOLE:1] "Loading...", source: https://appbrewery.github.io/gym/_next/static/chunks/pages/index-d263818a138e725c.js (1)
+[20344:1872:0827/151930.869:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
