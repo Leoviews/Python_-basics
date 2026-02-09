@@ -4,7 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3048800e-0655-4544-aa98-9bc8fec0e245" name="Changes" comment="Basics of Python" />
+    <list default="true" id="3048800e-0655-4544-aa98-9bc8fec0e245" name="Changes" comment="Basics of Python">
+      <change afterPath="$PROJECT_DIR$/Day 36/stock-news-extrahard-start/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PycharmProjects.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PycharmProjects.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 35/rain_alert/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 35/rain_alert/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 36/stock-news-extrahard-start/.project_config" beforeDir="false" afterPath="$PROJECT_DIR$/Day 35/rain_alert/.env" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 36/stock-news-extrahard-start/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 36/stock-news-extrahard-start/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day-17/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day-17/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,7 +27,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/100 Days of Code - The Complete Python Pro Bootcamp" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -26,12 +35,12 @@
     &quot;assignee&quot;: &quot;Leoviews&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Leoviews/100-DAYS-OF-PYTHON.git&quot;,
-    &quot;accountId&quot;: &quot;86b50767-4fc4-41e7-a039-bf3f89dc61e7&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Leoviews/Python_-basics",
+    "accountId": "86b50767-4fc4-41e7-a039-bf3f89dc61e7"
   }
-}</component>
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Day 38/main.py" root0="SKIP_INSPECTION" />
   </component>
@@ -43,38 +52,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Python.Iteration_of_dataframe.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Motivational.executor&quot;: &quot;Run&quot;,
-    &quot;Python.Other_Tkinter_Widgets.executor&quot;: &quot;Run&quot;,
-    &quot;Python.api.executor&quot;: &quot;Run&quot;,
-    &quot;Python.app.executor&quot;: &quot;Run&quot;,
-    &quot;Python.ball.executor&quot;: &quot;Run&quot;,
-    &quot;Python.challenge.executor&quot;: &quot;Run&quot;,
-    &quot;Python.cookie_bot.executor&quot;: &quot;Run&quot;,
-    &quot;Python.food.executor&quot;: &quot;Run&quot;,
-    &quot;Python.inheritance.executor&quot;: &quot;Run&quot;,
-    &quot;Python.interaction.executor&quot;: &quot;Run&quot;,
-    &quot;Python.main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.motivational_mail.executor&quot;: &quot;Run&quot;,
-    &quot;Python.new_main.executor&quot;: &quot;Run&quot;,
-    &quot;Python.oop_standards.executor&quot;: &quot;Run&quot;,
-    &quot;Python.paddle.executor&quot;: &quot;Run&quot;,
-    &quot;Python.player.executor&quot;: &quot;Run&quot;,
-    &quot;Python.real.executor&quot;: &quot;Run&quot;,
-    &quot;Python.scoreboard.executor&quot;: &quot;Run&quot;,
-    &quot;Python.slicing concept.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/ASUS/PycharmProjects&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;project.propVCSSupport.DirectoryMappings&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.Iteration_of_dataframe.executor": "Run",
+    "Python.Motivational.executor": "Run",
+    "Python.Other_Tkinter_Widgets.executor": "Run",
+    "Python.api.executor": "Run",
+    "Python.app.executor": "Run",
+    "Python.ball.executor": "Run",
+    "Python.challenge.executor": "Run",
+    "Python.cookie_bot.executor": "Run",
+    "Python.food.executor": "Run",
+    "Python.inheritance.executor": "Run",
+    "Python.interaction.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.motivational_mail.executor": "Run",
+    "Python.new_main.executor": "Run",
+    "Python.oop_standards.executor": "Run",
+    "Python.paddle.executor": "Run",
+    "Python.player.executor": "Run",
+    "Python.real.executor": "Run",
+    "Python.scoreboard.executor": "Run",
+    "Python.slicing concept.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/ASUS/PycharmProjects",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\ASUS\PycharmProjects\100 Days of Code - The Complete Python Pro Bootcamp" />
@@ -94,7 +107,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-53e2683a6804-9cdd278e9d02-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-251.26094.141" />
+        <option value="bundled-js-predefined-d6986cc7102b-09060db00ec0-JavaScript-PY-251.26927.90" />
+        <option value="bundled-python-sdk-41e8cd69c857-64d779b69b7a-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-251.26927.90" />
       </set>
     </attachedChunks>
   </component>
@@ -107,6 +121,7 @@
       <option name="presentableId" value="Default" />
       <updated>1742143519301</updated>
       <workItem from="1753190803226" duration="36000" />
+      <workItem from="1770637731871" duration="1020000" />
     </task>
     <task id="LOCAL-00001" summary="Basics of Python">
       <option name="closed" value="true" />
@@ -118,6 +133,9 @@
     </task>
     <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="UnknownFeatures">
     <option featureType="com.intellij.fileTypeFactory" implementationName="*.csv" />

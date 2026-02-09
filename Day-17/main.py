@@ -13,8 +13,8 @@ class User:
 
 
 
-user_1  = User("001", "angela")
-user_2 =  User("002", "jack")
+# user_1  = User("001", "angela")
+# user_2 =  User("002", "jack")
 
 user_1.follow(user_2)
 

@@ -1,14 +1,22 @@
 import requests
+import os
 from twilio.rest import Client
+from dotenv import load_dotenv
 
-api_key ="81b5b93f5ddefe03a09691b1304b7aba"
+
+load_dotenv()
+
+api_key = os.getenv("OWM_API_KEY")
+account_sid = os.getenv("TWILIO_ACCOUNT_SID")
+auth_token = os.getenv("TWILIO_AUTH_TOKEN")
+
+
 #OWM open weather map
 OWN_endpoint="https://api.openweathermap.org/data/2.5/forecast"
 #"https://api.openweathermap.org/data/2.5/forecast?lat=52.520008&lon=13.404954&appid={api_key}"
 
 #twilio site
-account_sid ="AC3babef11c2cec3be3c246fcf11190110"
-auth_token ="b3aec347a6dfedbd53780a73ffd7bcff"
+
 weather_params ={
     "lat":52.520008,
     "lon":13.404954,
